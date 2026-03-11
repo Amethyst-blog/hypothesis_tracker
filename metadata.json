@@ -1,0 +1,5 @@
+{
+  "name": "Hypothesis Tracker",
+  "description": "A visual hypothesis tracking system with bi-directional linking between phenomena and hypotheses, featuring a whiteboard interface and timeline view.",
+  "requestFramePermissions": []
+}
